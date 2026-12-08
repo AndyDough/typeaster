@@ -2291,3 +2291,191 @@ events:
         - "/usr/pkg"
         - "/opt"
 ...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/ProcessorCount.cmake:90 (find_program)"
+      - "thirdParty/TGUI/src/CMakeLists.txt:454 (ProcessorCount)"
+    mode: "program"
+    variable: "ProcessorCount_cmd_sysctl"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "sysctl"
+    candidate_directories:
+      - "/home/andydough/.local/bin/"
+      - "/home/andydough/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+      - "/usr/sbin/"
+      - "/sbin/"
+    searched_directories:
+      - "/home/andydough/.local/bin/sysctl"
+      - "/home/andydough/.cargo/bin/sysctl"
+      - "/usr/local/sbin/sysctl"
+      - "/usr/local/bin/sysctl"
+    found: "/usr/bin/sysctl"
+    search_context:
+      ENV{PATH}:
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.cargo/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/ProcessorCount.cmake:106 (find_program)"
+      - "thirdParty/TGUI/src/CMakeLists.txt:454 (ProcessorCount)"
+    mode: "program"
+    variable: "ProcessorCount_cmd_nproc"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nproc"
+    candidate_directories:
+      - "/home/andydough/.local/bin/"
+      - "/home/andydough/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/home/andydough/.local/bin/nproc"
+      - "/home/andydough/.cargo/bin/nproc"
+      - "/usr/local/sbin/nproc"
+      - "/usr/local/bin/nproc"
+    found: "/usr/bin/nproc"
+    search_context:
+      ENV{PATH}:
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.local/bin"
+        - "/home/andydough/.cargo/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "thirdParty/TGUI/src/CMakeLists.txt:482 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/andydough/projects/typeaster/CMakeFiles/CMakeScratch/TryCompile-5CfUZM"
+      binary: "/home/andydough/projects/typeaster/CMakeFiles/CMakeScratch/TryCompile-5CfUZM"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/andydough/projects/typeaster/thirdParty/TGUI/cmake/Modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/andydough/projects/typeaster/CMakeFiles/CMakeScratch/TryCompile-5CfUZM'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_28629/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_28629.dir/build.make CMakeFiles/cmTC_28629.dir/build
+        make[1]: Entering directory '/home/andydough/projects/typeaster/CMakeFiles/CMakeScratch/TryCompile-5CfUZM'
+        Building CXX object CMakeFiles/cmTC_28629.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++23 -o CMakeFiles/cmTC_28629.dir/src.cxx.o -c /home/andydough/projects/typeaster/CMakeFiles/CMakeScratch/TryCompile-5CfUZM/src.cxx
+        Linking CXX executable cmTC_28629
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_28629.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_28629.dir/src.cxx.o -o cmTC_28629
+        make[1]: Leaving directory '/home/andydough/projects/typeaster/CMakeFiles/CMakeScratch/TryCompile-5CfUZM'
+        
+      exitCode: 0
+...

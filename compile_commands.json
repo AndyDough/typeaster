@@ -1,0 +1,266 @@
+[
+{
+  "directory": "/home/andydough/projects/typeaster",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -isystem /home/andydough/projects/typeaster/thirdParty/TGUI/include -std=gnu++23 -o CMakeFiles/client.dir/src/client.cpp.o -c /home/andydough/projects/typeaster/src/client.cpp",
+  "file": "/home/andydough/projects/typeaster/src/client.cpp",
+  "output": "CMakeFiles/client.dir/src/client.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster",
+  "command": "/usr/bin/c++   -std=gnu++23 -o CMakeFiles/server.dir/src/server.cpp.o -c /home/andydough/projects/typeaster/src/server.cpp",
+  "file": "/home/andydough/projects/typeaster/src/server.cpp",
+  "output": "CMakeFiles/server.dir/src/server.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -x c++-header -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/cmake_pch.hxx.gch -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx.gch"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-26_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-26_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-26_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-26_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-22_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-22_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-22_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-22_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-21_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-21_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-21_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-21_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-20_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-20_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-20_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-20_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-29_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-29_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-29_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-29_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-19_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-19_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-19_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-19_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-9_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-9_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-9_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-9_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-18_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-18_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-18_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-18_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-17_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-17_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-17_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-17_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-28_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-28_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-28_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-28_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-16_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-16_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-16_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-16_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-25_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-25_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-25_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-25_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-14_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-14_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-14_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-14_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-1_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-1_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-1_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-1_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-4_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-4_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-4_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-4_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-13_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-13_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-13_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-13_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-12_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-12_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-12_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-12_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-3_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-3_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-3_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-3_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-30_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-30_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-30_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-30_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-15_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-15_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-15_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-15_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-2_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-2_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-2_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-2_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-5_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-5_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-5_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-5_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-10_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-10_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-10_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-10_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-27_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-27_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-27_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-27_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-23_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-23_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-23_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-23_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-8_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-8_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-8_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-8_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-6_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-6_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-6_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-6_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-24_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-24_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-24_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-24_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-11_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-11_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-11_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-11_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-7_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-7_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-7_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-7_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-31_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-31_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-31_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-31_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_batch-32_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-32_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-32_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_batch-32_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Unity/unity_WINDOW_BACKEND_SFML_cxx.cxx.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_WINDOW_BACKEND_SFML_cxx.cxx",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_WINDOW_BACKEND_SFML_cxx.cxx",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Unity/unity_WINDOW_BACKEND_SFML_cxx.cxx.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/FileDialogIconLoaderLinux.cpp.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/FileDialogIconLoaderLinux.cpp",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/FileDialogIconLoaderLinux.cpp",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/FileDialogIconLoaderLinux.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/DefaultBackendWindow.cpp.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/DefaultBackendWindow.cpp",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/DefaultBackendWindow.cpp",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/DefaultBackendWindow.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Backend/Font/SFML-Graphics/BackendFontSFML.cpp.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/Backend/Font/SFML-Graphics/BackendFontSFML.cpp",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/Backend/Font/SFML-Graphics/BackendFontSFML.cpp",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Backend/Font/SFML-Graphics/BackendFontSFML.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/src",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -Winvalid-pch -include /home/andydough/projects/typeaster/thirdParty/TGUI/src/CMakeFiles/tgui.dir/cmake_pch.hxx -o CMakeFiles/tgui.dir/Backend/SFML-Graphics.cpp.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/src/Backend/SFML-Graphics.cpp",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/src/Backend/SFML-Graphics.cpp",
+  "output": "thirdParty/TGUI/src/CMakeFiles/tgui.dir/Backend/SFML-Graphics.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/include -isystem /home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -o CMakeFiles/gui-builder.dir/src/Form.cpp.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/src/Form.cpp",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/src/Form.cpp",
+  "output": "thirdParty/TGUI/gui-builder/CMakeFiles/gui-builder.dir/src/Form.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/include -isystem /home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -o CMakeFiles/gui-builder.dir/src/GuiBuilder.cpp.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/src/GuiBuilder.cpp",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/src/GuiBuilder.cpp",
+  "output": "thirdParty/TGUI/gui-builder/CMakeFiles/gui-builder.dir/src/GuiBuilder.cpp.o"
+},
+{
+  "directory": "/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder",
+  "command": "/usr/bin/c++ -DTGUI_STATIC -I/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/include -isystem /home/andydough/projects/typeaster/thirdParty/TGUI/include -std=c++23 -Wall -Wextra -Wshadow -Wsign-conversion -Wfloat-conversion -Wnon-virtual-dtor -Wold-style-cast -Wcast-align -Wunused -Woverloaded-virtual -Wpedantic -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wnull-dereference -Wmisleading-indentation -Wduplicated-cond -Wlogical-op -Wsuggest-override -o CMakeFiles/gui-builder.dir/src/main.cpp.o -c /home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/src/main.cpp",
+  "file": "/home/andydough/projects/typeaster/thirdParty/TGUI/gui-builder/src/main.cpp",
+  "output": "thirdParty/TGUI/gui-builder/CMakeFiles/gui-builder.dir/src/main.cpp.o"
+}
+]
