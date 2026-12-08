@@ -9,7 +9,7 @@ find_package(Boost REQUIRED COMPONENTS asio)
 find_package(Boost REQUIRED COMPONENTS system)
 find_package(SFML 3 COMPONENTS Graphics REQUIRED)
 
-add_executable(client src/client.cpp)
+add_executable(client src/client.cpp src/player/Player.cpp src/player/PlayerConstants.cpp)
 target_link_libraries(client PRIVATE
     Boost::asio
     Boost::system
