@@ -4,7 +4,8 @@ A remix on asteroids that combines elements of typing with regular asteroids
 
 ### How to build:
 ```bash
-
+cmake --preset linux_gcc
+cmake --build --preset "Debug GCC"
 ```
 
 ## Core idea for server/client:

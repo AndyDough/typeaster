@@ -9,6 +9,20 @@ find_package(Boost REQUIRED COMPONENTS asio)
 find_package(Boost REQUIRED COMPONENTS system)
 find_package(SFML 3 COMPONENTS Graphics REQUIRED)
 
+include(cmake/CMakePackageManager.cmake)
+
+CPMAddPackage(
+    GITHUB_REPOSITORY texus/TGUI
+    GIT_SHALLOW ON
+    GIT_TAG f3c3fafd9c2c8a7e17565fa052ed8cdf4c8499e1
+    SYSTEM YES
+    OPTIONS
+    "TGUI_BACKEND SFML_GRAPHICS"
+    # TGUI_BACKEND:STRING="SFML_GRAPHICS"
+    # TGUI_USE_STATIC_STD_LIBS YES
+    EXCLUDE_FROM_ALL YES
+)
+
 add_executable(client src/client.cpp src/player/Player.cpp src/player/PlayerConstants.cpp)
 target_link_libraries(client PRIVATE
     Boost::asio
@@ -20,7 +34,7 @@ target_link_libraries(client PRIVATE
 add_executable(server src/server.cpp)
     target_link_libraries(server PRIVATE Boost::asio Boost::system)
 
-add_subdirectory(thirdParty/TGUI EXCLUDE_FROM_ALL SYSTEM)
+# add_subdirectory(thirdParty/TGUI EXCLUDE_FROM_ALL SYSTEM)
 
 add_compile_options(
     -g
