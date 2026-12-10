@@ -34,8 +34,10 @@ int main() {
     window.handleEvents(
         [&window](const sf::Event::Closed &closed) { window.close(); },
         [](const sf::Event::KeyPressed &keyPressed) { // Movement
-          std::println("Keycode:{:c}",
-                       static_cast<char>(keyPressed.code) + 'a');
+          if (static_cast<char>(keyPressed.code) + 'a' <= 'z') {
+            std::println("Keycode:{:c}",
+                         static_cast<char>(keyPressed.code) + 'a');
+          }
         });
 
     float delta = clock.restart().asSeconds();
