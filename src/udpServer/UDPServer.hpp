@@ -30,5 +30,15 @@ private:
         });
   }
 
-  void handleSend() {}
+  void handleSend() {
+    std::shared_ptr<std::string> testMessage(
+        new std::string("Have recieved input"));
+    m_socket.async_send_to(boost::asio::buffer(*testMessage), m_remoteEndpoint,
+                           [self = this](const boost::system::error_code &ec,
+                                         std::size_t byteTransfered) {
+                             checkError(ec);
+                             std::println("bytes sent:{}", byteTransfered);
+                             self->startRecieve();
+                           });
+  }
 };
