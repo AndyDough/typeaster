@@ -11,6 +11,7 @@
 #include <TGUI/Color.hpp>
 #include <TGUI/TGUI.hpp>
 #include <TGUI/Widgets/EditBox.hpp>
+#include <print>
 
 template <class... Ts> struct Overloaded : Ts... {
   using Ts::operator()...;
@@ -30,22 +31,17 @@ int main() {
     window.clear(sf::Color::Black);
 
     // Recieve player input
-    while (const std::optional event = window.pollEvent()) {
-      if (event->is<sf::Event::Closed>()) {
-        window.close();
-      } else {
-        event->visit(Overloaded{[](const sf::Event::KeyPressed &keyPressed) {
+    window.handleEvents(
+        [&window](const sf::Event::Closed &closed) { window.close(); },
+        [](const sf::Event::KeyPressed &keyPressed) { // Movement
+          std::println("Keycode:{:c}",
+                       static_cast<char>(keyPressed.code) + 'a');
+        });
 
-                                },
-                                [](const auto &) {}});
-      }
-    }
+    float delta = clock.restart().asSeconds();
+
+    window.draw(player);
+    window.display();
   }
-
-  float delta = clock.restart().asSeconds();
-
-  window.draw(player);
-  window.display();
-
   return 0;
 }
