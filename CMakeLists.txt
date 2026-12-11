@@ -31,7 +31,7 @@ target_link_libraries(client PRIVATE
     SFML::Graphics
 )
 
-add_executable(server src/server.cpp)
+add_executable(server src/server.cpp src/udpServer/UDPServer.cpp src/udpServer/UDPConnection.cpp)
     target_link_libraries(server PRIVATE Boost::asio Boost::system)
 
 # add_subdirectory(thirdParty/TGUI EXCLUDE_FROM_ALL SYSTEM)

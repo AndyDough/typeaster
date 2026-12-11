@@ -23,7 +23,13 @@ Client (The display and controller):
 
 ## RoadMap:
 
-[x] 1. Setup project build and modules
-[x] 2. Create Window
-[ ] 3. Set up server to recieve player position
-[ ] 4. Figure out word bank/library
+[x] - Setup project build and modules
+[x] - Create Window
+[ ] - Set up server to recieve player position
+[ ] - Figure out word bank/library
+
+## Things to do next stream:
+[ ] - shared_ptr may have not been created yet before the usage of it in
+    start recieve
+[ ] - Encode / Decode functions
+

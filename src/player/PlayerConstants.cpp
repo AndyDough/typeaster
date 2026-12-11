@@ -3,4 +3,5 @@
 
 namespace pc {
 sf::Vector2f playerSize{100, 100};
+float playerSpeed{5};
 }

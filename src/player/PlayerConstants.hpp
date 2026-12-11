@@ -3,4 +3,5 @@
 
 namespace pc {
 extern sf::Vector2f playerSize;
-}
+extern float playerSpeed;
+} // namespace pc
