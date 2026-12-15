@@ -1,11 +1,13 @@
 #pragma once
 #include <cstdint>
-struct PlayerPacketHeader {
-  std::uint32_t packetSize;
-  std::uint32_t id;
+
+enum class PacketID : std::uint32_t {
+  roomConnection,
+  movement,
+  typeAttack,
 };
 
-struct ServerPacketHeader {
+struct PacketHeader {
   std::uint32_t packetSize;
-  std::uint32_t id;
+  PacketID id;
 };

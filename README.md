@@ -29,7 +29,8 @@ Client (The display and controller):
 [ ] - Figure out word bank/library
 
 ## Things to do next stream:
-[ ] - shared_ptr may have not been created yet before the usage of it in
+[x] - Creating multiple sockets on the same port (7777) causing bug
+[x] - shared_ptr may have not been created yet before the usage of it in
     start recieve
-[ ] - Encode / Decode functions
+[x] - Encode / Decode functions
 

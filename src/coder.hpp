@@ -3,13 +3,13 @@
 #include <cstring>
 
 template <typename T>
-void serialize(T &dataArray, const ServerPacketHeader &message) {
-  std::memcpy(&dataArray[0], &message, sizeof(ServerPacketHeader));
+void serialize(T &dataArray, const PacketHeader &message) {
+  std::memcpy(&dataArray[0], &message, sizeof(PacketHeader));
 }
 
-template <typename T> ServerPacketHeader deserialize(T &serializedMessage) {
-  ServerPacketHeader msg;
-  std::memcpy(&msg, &serializedMessage[0], sizeof(ServerPacketHeader));
+template <typename T> PacketHeader deserialize(T &serializedMessage) {
+  PacketHeader msg;
+  std::memcpy(&msg, &serializedMessage[0], sizeof(PacketHeader));
 
   return msg;
 }
