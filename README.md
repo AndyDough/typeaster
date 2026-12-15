@@ -25,12 +25,23 @@ Client (The display and controller):
 
 [x] - Setup project build and modules
 [x] - Create Window
-[ ] - Set up server to recieve player position
-[ ] - Figure out word bank/library
-
-## Things to do next stream:
 [x] - Creating multiple sockets on the same port (7777) causing bug
 [x] - shared_ptr may have not been created yet before the usage of it in
     start recieve
 [x] - Encode / Decode functions
+[ ] - Figure out word bank/library
+
+## Things to do on stream:
+[ ] - Client connection to custom room
+[ ] - Set up client to recieve player position
+
+
+
+
+
+
+
+
+
+
 

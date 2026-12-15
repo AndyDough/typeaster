@@ -2,6 +2,7 @@
 #include "../PacketHeader.hpp"
 #include "../coder.hpp"
 #include "../player/Player.hpp"
+#include "ServerRoom.hpp"
 #include "UDPConnection.hpp"
 #include <boost/asio.hpp>
 #include <boost/asio/io_context.hpp>
@@ -17,8 +18,9 @@ private:
   udp::socket m_socket;
   udp::endpoint m_endpoint;
   std::shared_ptr<std::array<unsigned char, 250>> m_buffer;
-  // std::unordered_map<udp::endpoint, >
-  //     m_endpoints; // key: endpoints, value:
+  std::vector<ServerRoom> m_listOfRooms;
+  std::unordered_map<udp::endpoint, Player>
+      m_lobby; // key: endpoint, value: Player
 
 public:
   UdpServer(boost::asio::io_context &io_context)
@@ -32,4 +34,7 @@ public:
   // on Disconnection
 
   std::vector<sptrUDPC> &getRemoteEndpoints();
+
+private:
+  void createRoom();
 };

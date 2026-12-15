@@ -19,7 +19,6 @@ private:
 
   UdpConnection(boost::asio::io_context &io_context, UdpServer *server)
       : m_socket(io_context, udp::endpoint(udp::v4(), 7777)) {
-    std::println("Created Socket on port 7777");
   }
 
 public:
