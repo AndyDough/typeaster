@@ -3,6 +3,7 @@
 #include <SFML/Graphics/Color.hpp>
 #include <SFML/Graphics/RectangleShape.hpp>
 #include <SFML/System/Vector2.hpp>
+#include <string>
 
 enum class moveDirections { MOVE_UP, MOVE_LEFT, MOVE_RIGHT, MOVE_DOWN };
 
