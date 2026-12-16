@@ -48,7 +48,7 @@ void UdpServer::handlePacket(boost::system::error_code ec,
   startConnection();
 }
 
-void UdpServer::createRoom() {
+void UdpServer::createRoom(Client &client) {
   static constexpr std::string_view chars{
       "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"};
 

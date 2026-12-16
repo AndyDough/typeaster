@@ -1,10 +1,12 @@
 #pragma once
 #include "../udpServer/ServerRoom.hpp"
-#include <array>
 class Client {
 private:
   ServerRoom *m_room;
 
 public:
-  Client(){}
+  Client() : m_room(nullptr) {}
+
+  // A function to point the client to their serverRoom
+  void connectToRoom(ServerRoom *sr) { m_room = sr; }
 };

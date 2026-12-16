@@ -38,5 +38,5 @@ public:
   void handlePacket(boost::system::error_code ec, std::size_t bytesTransfered);
   // on Disconnection
 
-  void createRoom();
+  void createRoom(Client &client);
 };

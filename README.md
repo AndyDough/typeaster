@@ -32,9 +32,15 @@ Client (The display and controller):
 [ ] - Figure out word bank/library
 
 ## Things to do on stream:
-[ ] - Client connection to custom room
-[ ] - Set up client to recieve player position
-
+[ ] - Client connection to custom room (50% done)
+        - Create Room
+        - Join room
+        - Leave room
+        - A keep alive packet to check if client is still living (echo)
+            - remove them from lobby if they time out
+[ ] - Login
+       [ ] - Think about using tcp for stable connection
+[ ] - Fixing my include pathing
 
 
 
