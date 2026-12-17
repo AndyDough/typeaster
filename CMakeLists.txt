@@ -5,13 +5,16 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-include_directories(src)
-
-find_package(Boost REQUIRED COMPONENTS asio)
-find_package(Boost REQUIRED COMPONENTS system)
-find_package(SFML 3 COMPONENTS Graphics REQUIRED)
-
 include(cmake/CMakePackageManager.cmake)
+
+CPMAddPackage(
+    GITHUB_REPOSITORY SFML/SFML
+    GIT_SHALLOW ON
+    GIT_TAG 8835b6b955c96fa1ad1278a8dae6f05c4143effc
+    SYSTEM YES
+    OPTIONS
+    EXCLUDE_FROM_ALL YES
+)
 
 CPMAddPackage(
     GITHUB_REPOSITORY texus/TGUI
@@ -25,24 +28,7 @@ CPMAddPackage(
     EXCLUDE_FROM_ALL YES
 )
 
-add_executable(client src/client.cpp src/player/Player.cpp src/player/PlayerConstants.cpp)
-target_link_libraries(client PRIVATE
-    Boost::asio
-    Boost::system
-    TGUI::TGUI
-    SFML::Graphics
-)
+add_subdirectory(src)
 
-add_executable(server src/server.cpp src/server/UDPServer.cpp) 
-    target_link_libraries(server PRIVATE Boost::asio Boost::system)
 
-# add_subdirectory(thirdParty/TGUI EXCLUDE_FROM_ALL SYSTEM)
 
-add_compile_options(
-    -g
-    -ggdb
-    -Wall
-    -Wextra
-    -Wpedantic
-    -Wimplicit-fallthrough
-)
