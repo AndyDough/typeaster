@@ -5,6 +5,8 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+include_directories(src)
+
 find_package(Boost REQUIRED COMPONENTS asio)
 find_package(Boost REQUIRED COMPONENTS system)
 find_package(SFML 3 COMPONENTS Graphics REQUIRED)
@@ -31,7 +33,7 @@ target_link_libraries(client PRIVATE
     SFML::Graphics
 )
 
-add_executable(server src/server.cpp src/udpServer/UDPServer.cpp) 
+add_executable(server src/server.cpp src/server/UDPServer.cpp) 
     target_link_libraries(server PRIVATE Boost::asio Boost::system)
 
 # add_subdirectory(thirdParty/TGUI EXCLUDE_FROM_ALL SYSTEM)

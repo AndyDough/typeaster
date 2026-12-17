@@ -1,7 +1,7 @@
 #include "UDPServer.hpp"
-#include "../ErrorChecker.hpp"
-#include "../PacketHeader.hpp"
-#include "../coder.hpp"
+#include "ErrorChecker.hpp"
+#include "PacketHeader.hpp"
+#include "coder.hpp"
 #include <boost/asio/placeholders.hpp>
 #include <functional>
 #include <iostream>
@@ -32,7 +32,7 @@ void UdpServer::handlePacket(boost::system::error_code ec,
 
   switch (header.id) {
   case PacketID::roomCreation:
-    createRoom();
+    // createRoom();
     break;
   case PacketID::roomConnection:
     break;
