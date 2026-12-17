@@ -1,5 +1,5 @@
 #pragma once
-#include "../client/Client.hpp"
+#include "../client/ClientConnection.hpp"
 #include "ServerRoom.hpp"
 #include <boost/asio.hpp>
 #include <boost/asio/io_context.hpp>
@@ -22,8 +22,8 @@ private:
   udp::endpoint m_endpoint;
   std::shared_ptr<std::array<unsigned char, 250>> m_buffer;
   std::vector<ServerRoom> m_listOfRooms;
-  std::unordered_map<udp::endpoint, Client>
-      m_lobby; // key: endpoint, value: Player
+  std::unordered_map<udp::endpoint, ClientConnection>
+      m_lobby; // key: endpoint, value: Client
   std::random_device m_rd;
   std::mt19937 m_gen;
 
@@ -38,5 +38,5 @@ public:
   void handlePacket(boost::system::error_code ec, std::size_t bytesTransfered);
   // on Disconnection
 
-  void createRoom(Client &client);
+  void createRoom(ClientConnection &client);
 };

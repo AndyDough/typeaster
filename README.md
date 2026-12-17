@@ -36,11 +36,12 @@ Client (The display and controller):
         - Create Room
         - Join room
         - Leave room
+        NOTE:: only need if we aren't using tcp
         - A keep alive packet to check if client is still living (echo)
             - remove them from lobby if they time out
+
 [ ] - Login
        [ ] - Think about using tcp for stable connection
-[ ] - Fixing my include pathing
 
 
 

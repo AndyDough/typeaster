@@ -32,7 +32,7 @@ void UdpServer::handlePacket(boost::system::error_code ec,
 
   switch (header.id) {
   case PacketID::roomCreation:
-    // createRoom();
+    createRoom(m_lobby[m_endpoint]);
     break;
   case PacketID::roomConnection:
     break;
@@ -48,7 +48,7 @@ void UdpServer::handlePacket(boost::system::error_code ec,
   startConnection();
 }
 
-void UdpServer::createRoom(Client &client) {
+void UdpServer::createRoom(ClientConnection &client) {
   static constexpr std::string_view chars{
       "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"};
 

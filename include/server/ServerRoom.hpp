@@ -12,4 +12,8 @@ public:
   ServerRoom(std::array<char, 4> &roomCode) : m_roomCode{roomCode} {
     std::println("created room with roomcode:{}", m_roomCode);
   }
+
+  // join room function
+
+  // leave room function
 };
