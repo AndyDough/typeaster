@@ -5,6 +5,7 @@
 #include <SFML/System/Clock.hpp>
 #include <SFML/System/Vector2.hpp>
 #include <SFML/Window/Event.hpp>
+#include <SFML/Window/Keyboard.hpp>
 #include <SFML/Window/VideoMode.hpp>
 #include <TGUI/Backend/Renderer/SFML-Graphics/CanvasSFML.hpp>
 #include <TGUI/Backend/SFML-Graphics.hpp>
@@ -35,44 +36,61 @@ int main(int argc, char *argv[]) {
     sf::Vector2f screenCenter{sf::Vector2f{gv::windowSize} / 2.0f};
     Player player{screenCenter};
 
-    // Initalizing udp client-server stuff
-    boost::asio::io_context ioContext;
-    udp::resolver resolver(ioContext);
-
-    udp::endpoint receiverEndpoint =
-        *resolver.resolve(udp::v4(), argv[1], "7777").begin();
-
-    udp::socket socket(ioContext);
-    socket.open(udp::v4());
+    // // Initalizing udp client-server stuff
+    // boost::asio::io_context ioContext;
+    // udp::resolver resolver(ioContext);
+    //
+    // udp::endpoint receiverEndpoint =
+    //     *resolver.resolve(udp::v4(), argv[1], "7777").begin();
+    //
+    // udp::socket socket(ioContext);
+    // socket.open(udp::v4());
 
     while (window.isOpen()) {
       window.clear(sf::Color::Black);
 
+      float delta = clock.restart().asSeconds();
       // Recieve player input
       window.handleEvents(
           [&window](const sf::Event::Closed &closed) { window.close(); },
-          [&socket, &receiverEndpoint](
+          [&delta, &player /* &socket, &receiverEndpoint */](
               const sf::Event::KeyPressed &keyPressed) { // typing (a-z)
             if (static_cast<char>(keyPressed.code) + 'a' <= 'z') {
               std::println("Keycode:{:c}",
                            static_cast<char>(keyPressed.code) + 'a');
-              std::array<char, 1> sendBuffer = {
-                  static_cast<char>(static_cast<char>(keyPressed.code) + 'a')};
-              socket.send_to(boost::asio::buffer(sendBuffer), receiverEndpoint);
+              switch (keyPressed.code) {
+              case sf::Keyboard::Key::W:
+                player.movePlayer(Movement::moveForward, delta);
+                break;
+              case sf::Keyboard::Key::A:
+                player.movePlayer(Movement::turnLeft, delta);
+                break;
+              case sf::Keyboard::Key::D:
+                player.movePlayer(Movement::turnRight, delta);
+                break;
+              default:
+                break;
+              }
+              // std::array<char, 1> sendBuffer = {
+              //     static_cast<char>(static_cast<char>(keyPressed.code) +
+              //     'a')};
+              // socket.send_to(boost::asio::buffer(sendBuffer),
+              // receiverEndpoint);
             }
           });
 
       // Test to recieve data after sending a key press to server
-      std::array<char, 128> recvBuffer;
-      udp::endpoint senderEndpoint;
-      std::size_t len{
-          socket.receive_from(boost::asio::buffer(recvBuffer), senderEndpoint)};
-      std::cout.write(recvBuffer.data(), len);
+      // std::array<char, 128> recvBuffer;
+      // udp::endpoint senderEndpoint;
+      // std::size_t len{
+      //     socket.receive_from(boost::asio::buffer(recvBuffer),
+      //     senderEndpoint)};
+      // std::cout.write(recvBuffer.data(), len);
       // Test to recieve data after sending a key press to server
 
-      float delta = clock.restart().asSeconds();
+      player.update();
 
-      window.draw(player);
+      window.draw(player.getHitBox());
       window.display();
     }
 

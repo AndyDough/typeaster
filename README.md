@@ -32,6 +32,13 @@ Client (The display and controller):
 [ ] - Figure out word bank/library
 
 ## Things to do on stream:
+Gameplay:
+[ ] - Render a ship
+[ ] - control said ship
+[ ] - Flying asteroids
+
+
+Break from networking:
 [ ] - Client connection to custom room (50% done)
         - Create Room
         - Join room
@@ -40,7 +47,7 @@ Client (The display and controller):
         - A keep alive packet to check if client is still living (echo)
             - remove them from lobby if they time out
 
-[ ] - Login
+[ ] - Login: try to use boost asio coroutines :)
        [ ] - Think about using tcp for stable connection
 
 

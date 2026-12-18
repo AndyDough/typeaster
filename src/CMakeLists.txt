@@ -2,6 +2,7 @@ project(typeaster_src)
 
 include_directories(
   ../include
+  assets
 )
 
 find_package(Boost REQUIRED COMPONENTS asio)
@@ -9,7 +10,7 @@ find_package(Boost REQUIRED COMPONENTS system)
 # find_package(SFML 3 COMPONENTS Graphics REQUIRED)
 
 
-add_executable(client client.cpp player/Player.cpp player/PlayerConstants.cpp)
+add_executable(client client.cpp player/Player.cpp)
 target_link_libraries(client PRIVATE
     Boost::asio
     Boost::system
